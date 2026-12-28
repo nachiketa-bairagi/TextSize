@@ -20,7 +20,6 @@ Some MacBook Neo users report limited scaling on external monitors:
 text is too small, and the other resolutions look blurry or too big.
 TextSize adds in-between HiDPI sizes using a virtual screen.
 
-![TextSize menu](screenshot.png)
 
 ## Known issues
 - The screen arrangement may reset when the size changes.
