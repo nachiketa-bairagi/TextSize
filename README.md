@@ -1,2 +1,2 @@
-# TextSize
 TextSize is a small menu bar app for MacBook Neo users whose external monitor shows text that is too small, or blurry at other resolutions. Move the slider to choose from five HiDPI sizes, from 1920 × 1080 to 1280 × 720, and everything on the monitor scales together.
+It works by mirroring a virtual screen to your monitor. It relies on undocumented macOS features, so a macOS update may break it. This is an early version, made for 16:9 1080p monitors, and your screen arrangement may reset when you change size.
