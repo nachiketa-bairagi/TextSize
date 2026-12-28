@@ -14,3 +14,14 @@ macOS offers few scaling choices on many 1080p monitors. TextSize sits in the me
 - It relies on undocumented macOS features, so an update may break it.
 - The app is not notarized by Apple.
 - Sizes are fixed for 16:9, 1080p monitors.
+
+## The problem
+Some MacBook Neo users report limited scaling on external monitors:
+text is too small, and the other resolutions look blurry or too big.
+TextSize adds in-between HiDPI sizes using a virtual screen.
+
+![TextSize menu](screenshot.png)
+
+## Known issues
+- The screen arrangement may reset when the size changes.
+- Tested only on my own setup: MacBook Neo with a 1080p monitor.
